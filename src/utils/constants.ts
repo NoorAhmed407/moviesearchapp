@@ -1,0 +1,1 @@
+export const API_URL:string = "https://omdbapi.com/?apikey=bbad6c9d&";
